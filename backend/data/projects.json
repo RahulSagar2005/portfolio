@@ -1,0 +1,96 @@
+[
+  {
+    "id": "voicerag",
+    "title": "VoiceRAG — Voice-enabled PDF Q&A",
+    "description": "Production-style Flask app that ingests PDFs, builds a Qdrant vector index, and answers questions using Llama 3.1 8B (NVIDIA NIM) with optional Hugging Face TTS voice output. Multi-user auth, per-user API keys, and a query history view included.",
+    "tags": ["Flask", "RAG", "Qdrant", "Llama 3.1", "LangChain", "TTS", "HuggingFace"],
+    "category": "GenAI",
+    "github": "https://github.com/RahulSagar2005/voicerag",
+    "demo": null,
+    "highlights": [
+      "Embedding pipeline using sentence-transformers (all-MiniLM-L6-v2) upserted to Qdrant Cloud",
+      "Grounded generation via NVIDIA NIM (Llama 3.1 8B-Instruct) with retrieved top-k context",
+      "Two-tier TTS: Hugging Face Inference API primary, gTTS automatic fallback",
+      "Per-user API keys stored in SQLAlchemy — no shared secrets, BYO credentials flow",
+      "Security: Flask-Talisman headers + Flask-Limiter rate limits per endpoint (upload 10/min, query 30/min)"
+    ]
+  },
+  {
+    "id": "langgraph-chatbot",
+    "title": "Multi-Variant LangGraph Chatbot Framework",
+    "description": "Conversational AI lab: parallel LangGraph implementations covering database-backed memory, RAG, tool-use, and Model-Context-Protocol (MCP) servers, each paired with its own Streamlit frontend. Includes async support and LangSmith observability.",
+    "tags": ["LangGraph", "MCP", "RAG", "Streamlit", "SQLite", "LangSmith", "Python"],
+    "category": "Agentic AI",
+    "github": "https://github.com/RahulSagar2005/Chatbot",
+    "demo": null,
+    "highlights": [
+      "Five+ variants: DB-backed, tool-using, RAG, MCP, and async reference implementations",
+      "MCP integration connects the agent to pluggable tool servers via the standard protocol",
+      "Streamlit frontends for each variant — same backend, different UX surface",
+      "LangSmith tracing wired in for inspecting LLM calls, tool invocations, and latency",
+      "Persistent chat history in SQLite across sessions"
+    ]
+  },
+  {
+    "id": "whatsapp-chat-analyser",
+    "title": "WhatsApp Chat Analyser",
+    "description": "Streamlit app that turns raw WhatsApp chat exports into interactive insights — activity heatmaps, word clouds, emoji stats, most-active-user rankings, and message timelines. Tuned for Hinglish (Hindi-English code-mixed) conversations.",
+    "tags": ["Streamlit", "Pandas", "Matplotlib", "NLP", "WordCloud", "Python"],
+    "category": "NLP",
+    "github": "https://github.com/RahulSagar2005/whatsapp-chat-analyser",
+    "demo": null,
+    "highlights": [
+      "Robust parser handles multi-line messages, both 12/24-hour timestamps, and varied locale formats",
+      "Custom Hinglish stopword list (stop_hinglish.txt) — captures filler words like 'hai', 'kya', 'aur' that English stopword lists miss",
+      "Activity heatmaps on a per-day × per-hour grid reveal conversation cadence",
+      "Emoji and URL extraction via URLExtract + regex pipeline",
+      "Clean three-module split: preprocessor (parsing), helper (analytics), app (Streamlit UI)"
+    ]
+  },
+  {
+    "id": "movie-recommender",
+    "title": "Movie Recommender System",
+    "description": "Content-based movie recommender built from the TMDB metadata corpus — suggests similar films using cosine similarity over movie tags, genres, cast, and keywords.",
+    "tags": ["Python", "scikit-learn", "Pandas", "NLP", "Cosine Similarity", "Streamlit"],
+    "category": "ML",
+    "github": "https://github.com/RahulSagar2005/ML-PROJECT",
+    "demo": null,
+    "highlights": [
+      "Text-feature engineering: tags, genres, cast, and keywords merged into a single 'soup' vector per movie",
+      "Stemming + stopword removal applied before vectorization to reduce noise",
+      "CountVectorizer + cosine similarity — fast, deterministic, no training loop",
+      "Returns top-N similar titles given a movie query",
+      "Lightweight notebook deliverable, easy to extend with collaborative filtering"
+    ]
+  },
+  {
+    "id": "similar-song",
+    "title": "Similar Song Recommender",
+    "description": "Recommender that surfaces similar tracks from a song-feature dataset using vector similarity over audio metadata and descriptive features.",
+    "tags": ["Python", "scikit-learn", "Pandas", "Cosine Similarity", "Recommender"],
+    "category": "ML",
+    "github": "https://github.com/RahulSagar2005/ML-PROJECT",
+    "demo": null,
+    "highlights": [
+      "Pairwise cosine similarity over normalized song features",
+      "Top-N retrieval with deterministic ordering — no model drift between runs",
+      "Easily swappable feature set for alternative similarity definitions",
+      "Notebook format — clear, readable, step-by-step pipeline"
+    ]
+  },
+  {
+    "id": "weather-prediction",
+    "title": "Weather Prediction Model",
+    "description": "Supervised ML model that predicts weather outcomes (e.g., rain vs. clear) from meteorological features such as temperature, humidity, pressure, and wind.",
+    "tags": ["Python", "scikit-learn", "Pandas", "Classification", "Matplotlib"],
+    "category": "ML",
+    "github": "https://github.com/RahulSagar2005/ML-PROJECT",
+    "demo": null,
+    "highlights": [
+      "EDA-driven feature understanding (distribution plots, correlation checks) before modeling",
+      "Baseline + tuned classifier comparison (e.g., Logistic Regression vs. tree-based models)",
+      "Train/validation split with accuracy, precision, recall, and confusion matrix reporting",
+      "Reusable preprocessing block: missing-value handling + feature scaling"
+    ]
+  }
+]

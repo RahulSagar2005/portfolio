@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rahul Sagar — AI/ML Developer & Java Backend Engineer. BTech 3rd Year (IoT). Portfolio of RAG, agentic workflows, NLP, and ML projects." />
+  <meta name="theme-color" content="#0a0e0f" />
+  <title>Rahul Sagar — AI / ML · Backend Engineer</title>
+
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="nav-brand" aria-label="Home">
+        <span class="brand-glyph">&gt;_</span><span class="brand-name">rahul.sagar</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Open navigation menu"
+      >
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="#about"><span class="link-prefix">#</span>about</a></li>
+        <li><a class="nav-link" href="#skills"><span class="link-prefix">#</span>skills</a></li>
+        <li><a class="nav-link" href="#projects"><span class="link-prefix">#</span>projects</a></li>
+        <li><a class="nav-link" href="#contact"><span class="link-prefix">#</span>contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <canvas id="particles" class="particles" aria-hidden="true"></canvas>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content container">
+        <p class="hero-eyebrow">hi, my name is</p>
+        <h1 class="hero-name">Rahul Sagar<span class="hero-cursor" aria-hidden="true">.</span></h1>
+        <h2 class="hero-tagline">
+          <span class="hero-i">I build</span>
+          <span class="hero-typewrap">
+            <span id="typewriter" class="hero-typewriter" aria-live="polite"></span><span class="type-caret" aria-hidden="true">|</span>
+          </span>
+        </h2>
+        <p class="hero-sub">
+          AI/ML developer and Java backend engineer — I build retrieval-augmented and
+          agentic systems, NLP pipelines, and end-to-end ML products. BTech 3rd year (IoT),
+          IIITN, currently shipping voice-RAG, LangGraph agents, and recommender systems.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">
+            <span>View Projects</span>
+            <span class="btn-glyph" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn-ghost" href="/static/resume.pdf" download>
+            <span>Download Resume</span>
+            <span class="btn-glyph" aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <ul class="hero-stats" aria-label="Quick stats">
+          <li><span class="stat-num">8.44</span><span class="stat-label">CGPA</span></li>
+          <li><span class="stat-num">06+</span><span class="stat-label">Projects</span></li>
+          <li><span class="stat-num">04</span><span class="stat-label">Certifications</span></li>
+          <li><span class="stat-num">15+</span><span class="stat-label">Technologies</span></li>
+        </ul>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About section">
+        <span class="scroll-text">scroll</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <p class="section-tag">/* 01 */</p>
+          <h2 id="about-title" class="section-title">About<span class="dot">.</span></h2>
+
+          <div class="terminal" aria-label="Terminal bio">
+            <div class="terminal-header" aria-hidden="true">
+              <span class="dot-red"></span><span class="dot-yellow"></span><span class="dot-green"></span>
+              <span class="terminal-title">~/about-me.sh</span>
+            </div>
+            <pre class="terminal-body" id="terminalBody"></pre>
+          </div>
+
+          <ul class="about-bullets">
+            <li><span class="bullet-glyph">▹</span> BTech 3rd Year — IoT @ IIITN (2023–2027), CGPA 8.44</li>
+            <li><span class="bullet-glyph">▹</span> Building at the intersection of <strong>applied AI/ML</strong> and <strong>Java backend</strong></li>
+            <li><span class="bullet-glyph">▹</span> Hands-on with <strong>LangGraph, RAG, NLP, recommender systems</strong></li>
+            <li><span class="bullet-glyph">▹</span> Open to <strong>AI/ML &amp; backend internships</strong> — 2026</li>
+          </ul>
+
+          <div class="about-cards">
+            <div class="about-card">
+              <h4 class="about-card-title">// Currently</h4>
+              <p>Shipping <strong>VoiceRAG</strong> (Flask + Qdrant + Llama 3.1) and exploring <strong>LangGraph</strong> agent patterns with MCP and RAG variants.</p>
+            </div>
+            <div class="about-card">
+              <h4 class="about-card-title">// Strengths</h4>
+              <p><strong>NLP</strong> pipelines · <strong>retrieval systems</strong> · <strong>REST API</strong> design · production <strong>Java + Python</strong> delivery.</p>
+            </div>
+          </div>
+
+          <div class="tech-badges" aria-label="Primary tech stack">
+            <span class="badge">Python</span>
+            <span class="badge">Java</span>
+            <span class="badge">SQL</span>
+            <span class="badge">scikit-learn</span>
+            <span class="badge">Pandas</span>
+            <span class="badge">NumPy</span>
+            <span class="badge">Matplotlib</span>
+            <span class="badge">LangGraph</span>
+            <span class="badge">Flask</span>
+            <span class="badge">Streamlit</span>
+            <span class="badge">MySQL</span>
+            <span class="badge">Git</span>
+          </div>
+        </div>
+
+        <div class="about-avatar reveal">
+          <div class="avatar-frame">
+            <img src="/static/avatar.svg" alt="Monogram avatar for Rahul Sagar" />
+            <div class="avatar-glow" aria-hidden="true"></div>
+          </div>
+          <p class="avatar-caption">~/rahul-sagar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-tag">/* 02 */</p>
+        <h2 id="skills-title" class="section-title">Skills<span class="dot">.</span></h2>
+        <p class="section-sub">A non-exhaustive list of tools I reach for.</p>
+        <div id="skillsGrid" class="skills-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="section-tag">/* 03 */</p>
+        <h2 id="projects-title" class="section-title">Projects<span class="dot">.</span></h2>
+        <p class="section-sub">Selected work — filter by category.</p>
+
+        <div class="filter-bar" role="tablist" aria-label="Project category filter">
+          <button class="filter-btn is-active" data-filter="All" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="GenAI" role="tab" aria-selected="false">GenAI</button>
+          <button class="filter-btn" data-filter="Agentic AI" role="tab" aria-selected="false">Agentic AI</button>
+          <button class="filter-btn" data-filter="NLP" role="tab" aria-selected="false">NLP</button>
+          <button class="filter-btn" data-filter="ML" role="tab" aria-selected="false">ML</button>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-wrap">
+        <p class="section-tag">/* 04 */</p>
+        <h2 id="contact-title" class="section-title">Contact<span class="dot">.</span></h2>
+        <p class="section-sub">
+          I'm open to AI/ML and backend internship opportunities, and always happy to
+          chat about projects, ideas, or collaborations. Drop a message and I'll get back.
+        </p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label class="form-field">
+              <span class="form-label">Name</span>
+              <input type="text" name="name" id="fName" required minlength="1" maxlength="120" autocomplete="name" />
+              <span class="form-error" data-for="name"></span>
+            </label>
+            <label class="form-field">
+              <span class="form-label">Email</span>
+              <input type="email" name="email" id="fEmail" required autocomplete="email" />
+              <span class="form-error" data-for="email"></span>
+            </label>
+          </div>
+          <label class="form-field">
+            <span class="form-label">Subject</span>
+            <input type="text" name="subject" id="fSubject" required minlength="1" maxlength="200" />
+            <span class="form-error" data-for="subject"></span>
+          </label>
+          <label class="form-field">
+            <span class="form-label">Message</span>
+            <textarea name="message" id="fMessage" rows="6" required minlength="10" maxlength="5000"></textarea>
+            <span class="form-error" data-for="message"></span>
+          </label>
+
+          <!-- Honeypot — must remain empty. Hidden from real users. -->
+          <div class="hp" aria-hidden="true">
+            <label>Leave this field empty
+              <input type="text" name="hp_field" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submitBtn">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-spinner" aria-hidden="true"></span>
+          </button>
+
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p class="footer-line">
+        <span class="footer-prompt">$</span> echo "Building AI agents, RAG systems, and a lot of <span class="neon">recommender models</span>."
+      </p>
+      <ul class="social-list" aria-label="Social links">
+        <li><a class="social-link" href="https://github.com/RahulSagar2005" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.1c-3.2.7-3.87-1.36-3.87-1.36-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.69 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.8 1.18 1.82 1.18 3.08 0 4.42-2.7 5.4-5.26 5.68.41.35.78 1.04.78 2.1v3.11c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a></li>
+        <li><a class="social-link" href="https://www.linkedin.com/in/rahul-sagar-60839634a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.04 0 4.78 2.66 4.78 6.12V21h-4v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.86V21h-4V9Z"/></svg>
+        </a></li>
+        <li><a class="social-link" href="mailto:rahulsagarxgr2@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7L3.4 7h17.2L12 12Zm-9 5 7-5 2 1.4 2-1.4 7 5H3Z"/></svg>
+        </a></li>
+      </ul>
+    </div>
+    <p class="footer-copy container">
+      <span>© 2026 Rahul Sagar.</span>
+      <span class="dot-sep">•</span>
+      <span>Designed &amp; built with <span class="neon">care</span>.</span>
+    </p>
+  </footer>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

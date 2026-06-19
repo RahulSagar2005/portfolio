@@ -1,0 +1,61 @@
+[
+  {
+    "category": "Languages",
+    "skills": [
+      { "name": "Python", "level": 90, "icon": "Py" },
+      { "name": "Java", "level": 80, "icon": "Ja" },
+      { "name": "SQL", "level": 80, "icon": "DB" }
+    ]
+  },
+  {
+    "category": "ML & Data Science",
+    "skills": [
+      { "name": "scikit-learn", "level": 88, "icon": "sk" },
+      { "name": "Pandas", "level": 90, "icon": "PD" },
+      { "name": "NumPy", "level": 88, "icon": "NP" },
+      { "name": "Matplotlib", "level": 82, "icon": "PL" },
+      { "name": "Recommender Systems", "level": 78, "icon": "RS" },
+      { "name": "Computer Vision (basics)", "level": 65, "icon": "CV" }
+    ]
+  },
+  {
+    "category": "GenAI & Agentic AI",
+    "skills": [
+      { "name": "LangGraph", "level": 80, "icon": "LG" },
+      { "name": "Model Context Protocol (MCP)", "level": 72, "icon": "MCP" },
+      { "name": "RAG Pipelines", "level": 82, "icon": "RAG" },
+      { "name": "Vector Search (Qdrant)", "level": 78, "icon": "QD" },
+      { "name": "Llama / OpenAI LLMs", "level": 78, "icon": "LLM" },
+      { "name": "LangSmith Tracing", "level": 70, "icon": "LS" }
+    ]
+  },
+  {
+    "category": "NLP",
+    "skills": [
+      { "name": "Text Preprocessing", "level": 85, "icon": "TX" },
+      { "name": "Word Clouds & Frequency", "level": 82, "icon": "WC" },
+      { "name": "Custom Stopwords (Hinglish)", "level": 80, "icon": "HS" },
+      { "name": "Regex / URL Extraction", "level": 82, "icon": "RX" }
+    ]
+  },
+  {
+    "category": "Backend & APIs",
+    "skills": [
+      { "name": "Flask", "level": 85, "icon": "FK" },
+      { "name": "Streamlit", "level": 88, "icon": "ST" },
+      { "name": "REST API Design", "level": 82, "icon": "API" },
+      { "name": "Java (Core / Backend)", "level": 80, "icon": "JV" },
+      { "name": "MySQL", "level": 78, "icon": "MY" },
+      { "name": "SQLAlchemy", "level": 72, "icon": "SQ" }
+    ]
+  },
+  {
+    "category": "Tools & Workflow",
+    "skills": [
+      { "name": "Git", "level": 88, "icon": "GI" },
+      { "name": "GitHub", "level": 88, "icon": "GH" },
+      { "name": "VS Code", "level": 92, "icon": "VS" },
+      { "name": "Jupyter Notebook", "level": 85, "icon": "JN" }
+    ]
+  }
+]

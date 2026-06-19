@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# --- Virtual envs ---
+venv/
+.venv/
+env/
+.env
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# --- Logs ---
+*.log
+
+# --- Coverage / test artifacts ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Frontend build junk (we use vanilla, but be safe) ---
+node_modules/
+dist/
